@@ -1,0 +1,350 @@
+{
+    "auditoria_oee": [
+        {
+            "recurso": 100,
+            "peso_total": 15116.5,
+            "peso_perda": 667.5,
+            "oee_reportado": 96.23,
+            "qualidade_real": 95.58429530645321,
+            "gap_oee": 0.64570469354679
+        },
+        {
+            "recurso": 101,
+            "peso_total": 42015.9,
+            "peso_perda": 755.9,
+            "oee_reportado": 98.84,
+            "qualidade_real": 98.2009191758358,
+            "gap_oee": 0.6390808241641963
+        },
+        {
+            "recurso": 102,
+            "peso_total": 79226.5,
+            "peso_perda": 4076.42,
+            "oee_reportado": 98.29,
+            "qualidade_real": 94.85472663818292,
+            "gap_oee": 3.4352733618170816
+        },
+        {
+            "recurso": 103,
+            "peso_total": 240655.71,
+            "peso_perda": 9501.9,
+            "oee_reportado": 100.0,
+            "qualidade_real": 96.05166235199655,
+            "gap_oee": 3.948337648003445
+        },
+        {
+            "recurso": 104,
+            "peso_total": 188591.48,
+            "peso_perda": 7603.78,
+            "oee_reportado": 100.0,
+            "qualidade_real": 95.96812114736042,
+            "gap_oee": 4.031878852639579
+        },
+        {
+            "recurso": 105,
+            "peso_total": 249705.65,
+            "peso_perda": 17858.45,
+            "oee_reportado": 100.0,
+            "qualidade_real": 92.84819947005603,
+            "gap_oee": 7.151800529943969
+        },
+        {
+            "recurso": 201,
+            "peso_total": 70550.35,
+            "peso_perda": 2128.6,
+            "oee_reportado": 98.23,
+            "qualidade_real": 96.9828640113054,
+            "gap_oee": 1.247135988694609
+        },
+        {
+            "recurso": 401,
+            "peso_total": 73000.32,
+            "peso_perda": 1836.08,
+            "oee_reportado": 98.09,
+            "qualidade_real": 97.48483294319806,
+            "gap_oee": 0.605167056801946
+        },
+        {
+            "recurso": 402,
+            "peso_total": 28967.71,
+            "peso_perda": 1131.94,
+            "oee_reportado": 97.16,
+            "qualidade_real": 96.09240771880138,
+            "gap_oee": 1.067592281198614
+        },
+        {
+            "recurso": 500,
+            "peso_total": 3853.88,
+            "peso_perda": 68.81,
+            "oee_reportado": 99.69,
+            "qualidade_real": 98.21452665884772,
+            "gap_oee": 1.4754733411522807
+        },
+        {
+            "recurso": 501,
+            "peso_total": 64914.7,
+            "peso_perda": 2058.559,
+            "oee_reportado": 97.45,
+            "qualidade_real": 96.82882459596979,
+            "gap_oee": 0.6211754040302111
+        },
+        {
+            "recurso": 502,
+            "peso_total": 57249.67,
+            "peso_perda": 852.128,
+            "oee_reportado": 99.13,
+            "qualidade_real": 98.51155823256275,
+            "gap_oee": 0.6184417674372469
+        },
+        {
+            "recurso": 503,
+            "peso_total": 46729.27,
+            "peso_perda": 932.16,
+            "oee_reportado": 98.59,
+            "qualidade_real": 98.00519032289611,
+            "gap_oee": 0.5848096771038911
+        },
+        {
+            "recurso": 504,
+            "peso_total": 22945.73,
+            "peso_perda": 624.231,
+            "oee_reportado": 97.38,
+            "qualidade_real": 97.27953305473393,
+            "gap_oee": 0.10046694526606359
+        },
+        {
+            "recurso": 505,
+            "peso_total": 8049.12,
+            "peso_perda": 414.35,
+            "oee_reportado": 94.62,
+            "qualidade_real": 94.85223229371658,
+            "gap_oee": -0.23223229371657794
+        },
+        {
+            "recurso": 506,
+            "peso_total": 106541.0,
+            "peso_perda": 1761.15,
+            "oee_reportado": 98.41,
+            "qualidade_real": 98.34697440421998,
+            "gap_oee": 0.06302559578001876
+        },
+        {
+            "recurso": 507,
+            "peso_total": 261099.492,
+            "peso_perda": 3868.44,
+            "oee_reportado": 98.51,
+            "qualidade_real": 98.51840385809713,
+            "gap_oee": -0.008403858097125294
+        },
+        {
+            "recurso": 508,
+            "peso_total": 52336.943,
+            "peso_perda": 5770.69,
+            "oee_reportado": 90.72,
+            "qualidade_real": 88.97396433719868,
+            "gap_oee": 1.7460356628013187
+        },
+        {
+            "recurso": 509,
+            "peso_total": 27945.69,
+            "peso_perda": 331.7,
+            "oee_reportado": 99.25,
+            "qualidade_real": 98.81305489325904,
+            "gap_oee": 0.4369451067409642
+        },
+        {
+            "recurso": 510,
+            "peso_total": 22100.671,
+            "peso_perda": 382.38,
+            "oee_reportado": 99.51,
+            "qualidade_real": 98.26982628717471,
+            "gap_oee": 1.240173712825296
+        },
+        {
+            "recurso": 511,
+            "peso_total": 2371.02,
+            "peso_perda": 35.94,
+            "oee_reportado": 99.58,
+            "qualidade_real": 98.4841966748488,
+            "gap_oee": 1.095803325151195
+        },
+        {
+            "recurso": 512,
+            "peso_total": 30109.04,
+            "peso_perda": 836.63,
+            "oee_reportado": 99.05,
+            "qualidade_real": 97.22133286215701,
+            "gap_oee": 1.8286671378429844
+        },
+        {
+            "recurso": 513,
+            "peso_total": 217.69,
+            "peso_perda": 65.66,
+            "oee_reportado": 76.83,
+            "qualidade_real": 69.83784280398733,
+            "gap_oee": 6.99215719601267
+        },
+        {
+            "recurso": 901,
+            "peso_total": 0.0,
+            "peso_perda": 0.0,
+            "oee_reportado": 0.0,
+            "qualidade_real": 0.0,
+            "gap_oee": 0.0
+        }
+    ],
+    "causas_perda": [
+        {
+            "fator": "produto_200197",
+            "peso": 0.24933265186857195
+        },
+        {
+            "fator": "produto_200764",
+            "peso": 0.1818092368148493
+        },
+        {
+            "fator": "motivo_descr_FALHA OPERACIONAL ",
+            "peso": 0.15841788642099808
+        },
+        {
+            "fator": "motivo_descr_APARA DE SETUP",
+            "peso": 0.10326977473519049
+        },
+        {
+            "fator": "produto_200362",
+            "peso": 0.06359809737323958
+        },
+        {
+            "fator": "motivo_descr_MATERIAL NAO COMPATIVEL ",
+            "peso": 0.04861801790704199
+        },
+        {
+            "fator": "recurso",
+            "peso": 0.04701943618900776
+        },
+        {
+            "fator": "produto_200249",
+            "peso": 0.03691765738058207
+        },
+        {
+            "fator": "produto_200144",
+            "peso": 0.026317857347785086
+        },
+        {
+            "fator": "produto_100330",
+            "peso": 0.015564766670365876
+        }
+    ],
+    "anomalias": [
+        {
+            "op": 251,
+            "recurso": 401,
+            "produto": "400042",
+            "instante_inicio": "2024-12-13 12:09:00",
+            "instante_fim": "2024-12-13 16:32:00",
+            "quantidade_prod": 4277.291,
+            "peso_prod": 168.0,
+            "situacao": "N",
+            "anomalia": -1
+        },
+        {
+            "op": 485,
+            "recurso": 401,
+            "produto": "100482",
+            "instante_inicio": "2024-12-17 11:16:00",
+            "instante_fim": "2024-12-17 12:40:00",
+            "quantidade_prod": 5733.694,
+            "peso_prod": 168.8,
+            "situacao": "N",
+            "anomalia": -1
+        },
+        {
+            "op": 720,
+            "recurso": 401,
+            "produto": "400021",
+            "instante_inicio": "2024-12-19 14:36:00",
+            "instante_fim": "2024-12-19 15:12:00",
+            "quantidade_prod": 4217.884,
+            "peso_prod": 84.0,
+            "situacao": "N",
+            "anomalia": -1
+        },
+        {
+            "op": 833,
+            "recurso": 401,
+            "produto": "400026",
+            "instante_inicio": "2024-12-24 15:00:00",
+            "instante_fim": "2024-12-24 16:45:00",
+            "quantidade_prod": 4266.088,
+            "peso_prod": 118.0,
+            "situacao": "N",
+            "anomalia": -1
+        },
+        {
+            "op": 490,
+            "recurso": 402,
+            "produto": "400019",
+            "instante_inicio": "2024-12-13 09:24:00",
+            "instante_fim": "2024-12-13 10:35:00",
+            "quantidade_prod": 3546.638,
+            "peso_prod": 196.2,
+            "situacao": "N",
+            "anomalia": -1
+        },
+        {
+            "op": 631,
+            "recurso": 402,
+            "produto": "400049",
+            "instante_inicio": "2024-12-19 08:57:00",
+            "instante_fim": "2024-12-19 10:24:00",
+            "quantidade_prod": 3074.785,
+            "peso_prod": 146.0,
+            "situacao": "N",
+            "anomalia": -1
+        },
+        {
+            "op": 783,
+            "recurso": 402,
+            "produto": "400054",
+            "instante_inicio": "2024-12-23 09:34:00",
+            "instante_fim": "2024-12-23 12:20:00",
+            "quantidade_prod": 4682.504,
+            "peso_prod": 215.0,
+            "situacao": "N",
+            "anomalia": -1
+        },
+        {
+            "op": 783,
+            "recurso": 402,
+            "produto": "400054",
+            "instante_inicio": "2024-12-23 12:20:00",
+            "instante_fim": "2024-12-23 15:22:00",
+            "quantidade_prod": 3245.085,
+            "peso_prod": 149.0,
+            "situacao": "N",
+            "anomalia": -1
+        },
+        {
+            "op": 42,
+            "recurso": 501,
+            "produto": "100013",
+            "instante_inicio": "2024-12-05 15:00:00",
+            "instante_fim": "2024-12-05 15:49:00",
+            "quantidade_prod": 6030.7692,
+            "peso_prod": 14.5643,
+            "situacao": "N",
+            "anomalia": -1
+        },
+        {
+            "op": 249,
+            "recurso": 105,
+            "produto": "200119",
+            "instante_inicio": "2024-12-04 12:20:00",
+            "instante_fim": "2024-12-04 15:49:00",
+            "quantidade_prod": 378.29,
+            "peso_prod": 378.29,
+            "situacao": "N",
+            "anomalia": -1
+        }
+    ]
+}

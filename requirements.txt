@@ -1,0 +1,18 @@
+# API & Web Server
+fastapi
+uvicorn
+pydantic
+
+# Data Science & Machine Learning
+pandas
+numpy
+scikit-learn
+xgboost
+shap
+
+# Database & Integration
+sqlalchemy
+psycopg2-binary
+python-dotenv
+requests
+neo4j
